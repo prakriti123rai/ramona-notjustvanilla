@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5eee6">
+<meta name="description" content="A small creator-led campaign concept for Not Just Vanilla, by Ramona.">
+<title>The Skin We Don't Talk About — Ramona for Not Just Vanilla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5eee6;--ink:#28251f;--muted:#746c62;--orange:#c65d3a;--peach:#e9c5b1;--green:#465747;--line:rgba(40,37,31,.16);--white:#fffaf4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.13em;text-transform:uppercase}.brand{font-weight:700;letter-spacing:.24em}.nav-note{color:var(--muted)}.hero{min-height:690px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;padding:76px 0 88px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--orange);font-weight:700}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(56px,7.6vw,100px);line-height:.94;letter-spacing:-.055em;font-weight:500;margin:22px 0 26px;max-width:680px}.hero h1 em{color:var(--orange);font-weight:500}.lead{font-size:17px;line-height:1.75;color:#5d564d;max-width:510px}.byline{margin-top:38px;display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.byline:before{content:"";width:38px;height:1px;background:var(--orange)}.art{height:510px;position:relative;background:#dfbca8;border-radius:48% 48% 8px 8px;overflow:hidden}.art:before{content:"";position:absolute;width:330px;height:440px;border-radius:48% 48% 44% 44%;background:#b66d53;left:50%;top:54%;transform:translate(-50%,-50%) rotate(-8deg)}.art:after{content:"";position:absolute;width:260px;height:365px;border-radius:50% 50% 42% 42%;background:#e8c9b5;left:50%;top:57%;transform:translate(-50%,-50%) rotate(8deg);box-shadow:inset -20px -10px 0 rgba(142,83,62,.08)}.sun{position:absolute;width:135px;height:135px;border-radius:50%;background:#f3dfb9;right:9%;top:8%}.art-label{position:absolute;z-index:2;left:28px;bottom:28px;color:#fff8ef;font-family:"Playfair Display",serif;font-size:26px;line-height:1.05;max-width:180px}.art-stamp{position:absolute;z-index:3;right:24px;bottom:28px;border:1px solid rgba(255,250,244,.8);border-radius:50%;width:84px;height:84px;display:grid;place-items:center;color:#fffaf4;text-align:center;font-size:9px;letter-spacing:.14em;text-transform:uppercase;transform:rotate(12deg)}.section{padding:105px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:.55fr 1fr;gap:50px;margin-bottom:55px}.section h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,61px);font-weight:500;line-height:1.04;letter-spacing:-.035em;margin:13px 0}.section-intro{font-size:17px;line-height:1.8;color:var(--muted);max-width:600px;align-self:end}.quote{font-family:"Playfair Display",serif;font-size:clamp(32px,4.4vw,54px);line-height:1.16;max-width:900px}.quote em{color:var(--orange)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--white);padding:30px 27px;min-height:245px;border:1px solid rgba(40,37,31,.08)}.num{font-size:11px;letter-spacing:.18em;color:var(--orange)}.card h3{font-family:"Playfair Display",serif;font-size:28px;font-weight:500;margin:34px 0 12px}.card p{color:var(--muted);line-height:1.7;font-size:14px;margin:0}.experiment{background:var(--green);color:#f8f1e9;padding:85px 0}.experiment .eyebrow{color:#e9b99e}.experiment h2{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(42px,5vw,64px);line-height:1.02;margin:16px 0 20px}.experiment .section-intro{color:rgba(248,241,233,.75);max-width:650px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:55px}.step{border-top:1px solid rgba(248,241,233,.35);padding-top:18px}.step b{font-family:"Playfair Display",serif;font-size:28px;font-weight:500}.step p{font-size:14px;line-height:1.7;color:rgba(248,241,233,.72)}.note{font-size:12px;color:rgba(248,241,233,.55);margin-top:35px;max-width:700px;line-height:1.7}.close{padding:110px 0;text-align:center}.close h2{font-family:"Playfair Display",serif;font-size:clamp(45px,6vw,76px);line-height:1.02;font-weight:500;max-width:800px;margin:20px auto}.close p{color:var(--muted);line-height:1.8;max-width:560px;margin:0 auto 30px}.cta{display:inline-flex;align-items:center;gap:18px;background:var(--orange);color:#fffaf4;text-decoration:none;padding:17px 23px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.cta:hover{background:#a94c30;transform:translateY(-2px)}.footer{border-top:1px solid var(--line);padding:27px 0 36px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:12px}.footer strong{color:var(--ink);letter-spacing:.2em}.footer a{text-decoration:none}.footer a:hover{color:var(--orange)}.tiny{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:760px){.wrap{width:min(100% - 34px,560px)}.hero{grid-template-columns:1fr;gap:36px;padding:65px 0}.hero h1{font-size:clamp(55px,16vw,82px)}.art{height:390px;max-width:430px;width:100%;margin:auto}.section{padding:75px 0}.section-head{grid-template-columns:1fr;gap:10px;margin-bottom:35px}.cards,.steps{grid-template-columns:1fr}.card{min-height:0}.card h3{margin:22px 0 10px}.experiment{padding:72px 0}.close{padding:80px 0}.footer{flex-direction:column}.nav-note{font-size:10px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">RAMONA</div>
+  <div class="nav-note">A little idea for Not Just Vanilla</div>
+</header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <div class="eyebrow">A creator-led conversation · Campaign concept</div>
+      <h1>The skin<br>we don't<br><em>talk about.</em></h1>
+      <p class="lead">We have a whole language for facial skincare. But when it comes to the rest of our skin, most of us are still figuring it out quietly. What if we changed that?</p>
+      <div class="byline">An idea by Ramona for Not Just Vanilla</div>
+    </div>
+    <div class="art" aria-label="Abstract warm-toned editorial illustration">
+      <div class="sun"></div>
+      <div class="art-label">Real skin.<br>Real stories.<br>No big reveal.</div>
+      <div class="art-stamp">A small<br>social<br>experiment</div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <div><div class="eyebrow">The thought</div><h2>Bodycare deserves a better conversation.</h2></div>
+      <p class="section-intro">Stretch marks. Texture. Dryness. Body acne. The little things we notice, search for and sometimes feel awkward talking about. They're part of real skin, too — not problems that need to be hidden.</p>
+    </div>
+    <div class="quote">“What if we made space for the skin stories that usually stay <em>off-camera?</em>”</div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <div><div class="eyebrow">The idea</div><h2>Three creators. Three honest stories.</h2></div>
+      <p class="section-intro">A deliberately small pilot to see whether an honest, creator-first conversation can help more people feel seen — while introducing Not Just Vanilla through a natural bodycare routine.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="num">01 / THE STORY</div><h3>“I used to hide…”</h3><p>A creator shares one bodycare concern they've felt hesitant to talk about, in their own words and on their own terms.</p></article>
+      <article class="card"><div class="num">02 / THE ROUTINE</div><h3>“Here's what works for me.”</h3><p>A simple, everyday routine featuring a relevant Not Just Vanilla product, with clear, honest context and no exaggerated promises.</p></article>
+      <article class="card"><div class="num">03 / THE QUESTION</div><h3>“What about you?”</h3><p>Invite the community to share the bodycare topics they wish were discussed more openly. Turn comments into the next conversation.</p></article>
+    </div>
+  </section>
+
+  <section class="experiment">
+    <div class="wrap">
+      <div class="eyebrow">Keep it intentionally small</div>
+      <h2>A 7-day creator<br>conversation pilot.</h2>
+      <p class="section-intro">Not a large-scale campaign proposal. Just a low-lift way to test the idea, learn what resonates and decide together whether it deserves a bigger moment.</p>
+      <div class="steps">
+        <div class="step"><b>01 · Select</b><p>Choose 3 relatable micro-creators whose audiences and stories align with the brand.</p></div>
+        <div class="step"><b>02 · Create</b><p>Each creator makes one short-form video and a few story frames, guided by a shared creative prompt.</p></div>
+        <div class="step"><b>03 · Learn</b><p>Review saves, meaningful comments, audience responses and content fit — then decide what to build next.</p></div>
+      </div>
+      <p class="note">This is a speculative creative concept prepared by Ramona, not an existing partnership or a claim of campaign results. Creator selection, product integration, deliverables, usage rights and budget would be agreed with the Not Just Vanilla team before execution.</p>
+    </div>
+  </section>
+
+  <section class="wrap close">
+    <div class="eyebrow">A thought worth exploring?</div>
+    <h2>Could we make this conversation happen together?</h2>
+    <p>We'd love to hear what's on your mind for Not Just Vanilla and see if this small idea could fit into your plans. No big presentation — just a 15-minute conversation.</p>
+    <a class="cta" href="mailto:ramonagencyofficial@gmail.com?subject=A%20conversation%20about%20The%20Skin%20We%20Don%27t%20Talk%20About">Let's talk <span aria-hidden="true">↗</span></a>
+  </section>
+</main>
+<footer class="wrap footer">
+  <div><strong>RAMONA</strong><br><span class="tiny">Make your own moment.</span></div>
+  <div><a href="mailto:ramonagencyofficial@gmail.com">ramonagencyofficial@gmail.com</a><br><a href="tel:+918383060184">+91 83830 60184</a></div>
+  <div>Made with intention · India</div>
+</footer>
+</body>
+</html>
